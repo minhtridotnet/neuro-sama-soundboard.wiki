@@ -18,12 +18,20 @@ Any version between the two fully supported versions should be fully supported t
 ***
 ## Simplified list
 
-Neuro-sama Soundboard should work on every browser from 2016 and newer. I'm planning to make a legacy version, which will extend to browsers as old as 2010.
-
+Neuro-sama Soundboard should work on every browser from 2016 and newer.
 - Chrome 49+
 - Firefox 52+
 - Safari 10+ (not tested yet)
 - Safari for iOS 10+
+
+Neuro-sama Soundboard Legacy works on older browsers, as long as it supports TLS 1.2.
+- Chrome 29+
+- Firefox 24-26*, 27+
+- Safari 7+ (not tested yet)
+- Safari for iOS 5+
+- Internet Explorer 9-10*, 11
+
+\* TLS 1.2 is off by default.
 
 ***
 ## Chrome (and all chromium based browsers)
@@ -131,6 +139,8 @@ Not supported, page loads
 There is a massive gap between the title and the buttons
 
 Quicksand font defaults to slim because `font-weight: 600;` is not supported
+
+
 
 **Note:**
 
