@@ -8,7 +8,7 @@
 
 [1.3.2](https://web.archive.org/web/20260518173527/https://minhtridotnet.github.io/neuro-sama-soundboard/)
 
-[1.2.6_1](https://web.archive.org/web/20260505010757/https://minhtridotnet.github.io/neuro-sama-soundboard/)
+[1.2.6_2](https://web.archive.org/web/20260505010757/https://minhtridotnet.github.io/neuro-sama-soundboard/)
 
 [1.2.3](https://web.archive.org/web/20260414122051/https://minhtridotnet.github.io/neuro-sama-soundboard/)
 
