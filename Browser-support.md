@@ -104,6 +104,9 @@ Not supported, page refuses to load
 ### ✅ iOS 18.7.7
 Fully supported (Version 1.2.3 and above)
 
+### ✅ iOS 14.6
+Fully supported (Version 1.3.4 and above)
+
 ### ✅ iOS 12.5.7
 Fully supported (still laggy), but there is a bug in the iframe part, which overflows the page (Version 1.3.3 and above)
 
