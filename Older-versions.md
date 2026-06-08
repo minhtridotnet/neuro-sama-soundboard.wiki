@@ -2,7 +2,9 @@
 
 ## Main Version
 
-[1.3.4](https://web.archive.org/web/20260525171916/https://minhtridotnet.github.io/neuro-sama-soundboard/) (latest - uses 1.3.3_1 CSS, so some stuff are broken)
+[1.3.4_1](https://web.archive.org/web/20260608155417/https://minhtridotnet.github.io/neuro-sama-soundboard/) (Latest)
+
+[1.3.4](https://web.archive.org/web/20260603153111/https://minhtridotnet.github.io/neuro-sama-soundboard/)
 
 [1.3.3_1](https://web.archive.org/web/20260525155407/https://minhtridotnet.github.io/neuro-sama-soundboard/)
 
@@ -14,7 +16,9 @@
 
 ## Legacy Version
 
-[1.1.9_L1](https://web.archive.org/web/20260526041119/https://minhtridotnet.github.io/neuro-sama-soundboard/legacy.html) (Latest)
+[1.1.9_L2](https://web.archive.org/web/20260608155909/https://minhtridotnet.github.io/neuro-sama-soundboard/legacy.html) (Latest)
+
+[1.1.9_L1](https://web.archive.org/web/20260526041119/https://minhtridotnet.github.io/neuro-sama-soundboard/legacy.html)
 
 ### Note
 
